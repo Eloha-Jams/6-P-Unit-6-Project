@@ -16,10 +16,24 @@ void draw(){
   fill(255,196,198);
   rect(0, 0, 500, 500);
 
+
+    //ears
+fill(213,90,78,);
+ strokeWeight(15);
+  strokeJoin(ROUND);
+  triangle(340-190,250-90,200-190,340-90,340-190,340-90);
+
   //body
-  fill(192,56,40, );
+  fill(213,90,78, );
+   stroke(97, 11, 14);
+  strokeWeight(5);
+  strokeJoin(ROUND);
   ellipse(190, 300, 150, 150,);
-  ellipse(190, 230, 168, 168,);
+  rect(103, 150, 170, 165, 200);
+
+
+  
+  
   
 
   
